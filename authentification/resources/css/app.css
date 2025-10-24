@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+@config {
+    content: [ './resources/**/*.blade.php',
+        './resources/**/*.js',
+        ];
+    dark-mode: class;
+}
